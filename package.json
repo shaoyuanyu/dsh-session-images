@@ -1,0 +1,39 @@
+{
+  "name": "dsh-session-images",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Show images inline in DeepSeek Harness conversations, with multi-image grids, notes, comparison, compaction-aware image lifecycle, and grouped per-Session image cleanup.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "icon": "icon.svg"
+}

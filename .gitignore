@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# show_image inline 预览（每次调用按会话工作目录重新生成）
+.dsh-session-images/

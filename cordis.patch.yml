@@ -1,0 +1,8 @@
+# dsh-session-images bundle patch.
+#
+# The bundle row mounts the Host half (`show_image`) and, through the package's
+# `dsh.client` declaration, adds the browser half (the inline card and the
+# Images session view) to the Web client roster.
+- insert:
+    - id: session-images
+      name: 'dsh-session-images'
